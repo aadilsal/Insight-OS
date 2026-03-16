@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+.pytest_cache/
+
+# Backend runtime and local state
+backend/.env
+backend/runtime_state/*.json
+backend/temp_dbs/*.db
+backend/temp_dbs/*.owner.json
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/test-results/
+frontend/playwright-report/
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel/
+
+# API runtime cache
+api/__pycache__/
